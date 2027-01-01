@@ -7,8 +7,8 @@
 <p><strong>Minecraft: Java Edition on Android, reimagined by ZeroStudios.</strong></p>
 
 <p>
-  <a href="https://github.com/VenZ9/Zero-X-Releases/releases/tag/v1.0.0">
-    <img src="https://img.shields.io/badge/Release-v1.0.0-8B5CF6?style=for-the-badge" alt="Release v1.0.0" />
+  <a href="https://github.com/VenZ9/Zero-X-Releases/releases/tag/v1.0.1">
+    <img src="https://img.shields.io/badge/Release-v1.0.1-8B5CF6?style=for-the-badge" alt="Release v1.0.1" />
   </a>
   <img src="https://img.shields.io/badge/Android-8.0%2B-1E1B2E?style=for-the-badge&logo=android&logoColor=34D399" alt="Android 8.0+" />
   <img src="https://img.shields.io/badge/Arch-ARM64%20%7C%20ARM32%20%7C%20Universal-1E1B2E?style=for-the-badge" alt="Architectures" />
@@ -33,9 +33,9 @@
 
 | Build | Best For | Size | Download |
 | :--- | :--- | :---: | :---: |
-| **`arm64-v8a`** | Most modern Android phones (64-bit ARM) | `207.3 MB` | [**Download ARM64**](https://github.com/VenZ9/Zero-X-Releases/releases/download/v1.0.0/ZeroX-1.0.0-arm64-v8a.apk) |
-| **`armeabi-v7a`** | Older 32-bit ARM Android devices | `194.2 MB` | [**Download ARM32**](https://github.com/VenZ9/Zero-X-Releases/releases/download/v1.0.0/ZeroX-1.0.0-armeabi-v7a.apk) |
-| **`universal`** | All architectures (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) | `394.3 MB` | [**Download Universal**](https://github.com/VenZ9/Zero-X-Releases/releases/download/v1.0.0/ZeroX-1.0.0-universal.apk) |
+| **`arm64-v8a`** | Most modern Android phones (64-bit ARM) | `207.3 MB` | [**Download ARM64**](https://github.com/VenZ9/Zero-X-Releases/releases/download/v1.0.1/ZeroX-1.0.1-arm64-v8a.apk) |
+| **`armeabi-v7a`** | Older 32-bit ARM Android devices | `194.2 MB` | [**Download ARM32**](https://github.com/VenZ9/Zero-X-Releases/releases/download/v1.0.1/ZeroX-1.0.1-armeabi-v7a.apk) |
+| **`universal`** | All architectures (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) | `394.3 MB` | [**Download Universal**](https://github.com/VenZ9/Zero-X-Releases/releases/download/v1.0.1/ZeroX-1.0.1-universal.apk) |
 
 > [!TIP]
 > **Which APK should I pick?**
@@ -47,9 +47,9 @@
 <summary><strong>Verify SHA-256 Checksums</strong></summary>
 
 ```text
-ZeroX-1.0.0-arm64-v8a.apk    ade87cb73d005c6becdaa87ea1796c1ede7b3f1ebf602f63d8d0207c2a989f43
-ZeroX-1.0.0-armeabi-v7a.apk  dbd5132728592117b5f383921ca13766b7f13c286794986fb169f6e6556da6dc
-ZeroX-1.0.0-universal.apk    a5d1624828ac04e846ace460b85a06f9815386513a53e09bf1e4b8e9b3f62160
+ZeroX-1.0.1-arm64-v8a.apk    a21b73a09aacac64496527018b8005111e60dbd8c98f5829feb8b7eeb72786b6
+ZeroX-1.0.1-armeabi-v7a.apk  04fed4097d7ec7d5295419759cadd780472eec5ae2beda8391753a5657800709
+ZeroX-1.0.1-universal.apk    f04413acd639ba12cea442c0141f2d232d4e7559d7123c708ba84605236d6a79
 ```
 
 </details>
